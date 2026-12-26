@@ -1,0 +1,23 @@
+{
+  "name": "fetch-retry-lite",
+  "version": "1.0.0",
+  "description": "Retry failed fetch requests with timeout, backoff, and clear attempt errors.",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "test": "node --test",
+    "example": "node examples/basic.js"
+  },
+  "keywords": [
+    "fetch",
+    "retry",
+    "api",
+    "nodejs",
+    "http"
+  ],
+  "author": "Erfan Ahmed",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
